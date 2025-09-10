@@ -1,0 +1,19 @@
+Financial System assistor:
+-Income Statement
+    -Income 
+	-Expense
+-Balance Sheet 
+    -Assets
+	-liabilities
+	
+Basic system requirements 
+1. User will have fixed Income as an input 
+1.a There is deduction 
+2. User can add and remove expenses
+2.a Total of expenses must be generated and Updated
+
+Balance Sheet 
+3. User can add assets and remove and also the income that they generate.
+4. User can add and remove liabilities, with the money that they take out and the current total.
+
+Balancing (Income Statement and Balance sheet)
